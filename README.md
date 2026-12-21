@@ -1,6 +1,7 @@
 # Brace Android
 
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.joelromanpr.brace/brace-core?filter=%21%2A-%2A&label=Maven%20Central&color=3156b8)](https://central.sonatype.com/artifact/io.github.joelromanpr.brace/brace-core/1.0.0)
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-30363D?logo=githubsponsors&logoColor=EA4AAA)](https://github.com/sponsors/joelromanpr)
 
 Compose components for Android apps with a lot going on: forms, filters, dialogs, and data tables. Brace has its own look and works with touch, keyboard, and screen readers.
 
@@ -54,3 +55,9 @@ The comparison uses a [pinned reference version](BLUEPRINT_BASELINE.md). [Licens
 ## Contribute
 
 Pick a component from the [public project board](https://github.com/users/joelromanpr/projects/1) or [roadmap](ROADMAP.md), then follow [the contribution guide](CONTRIBUTING.md). See [security](SECURITY.md) for private vulnerability reports and [support](SUPPORT.md) for help. Apache-2.0 [license](LICENSE).
+
+## Sponsorship
+
+Your support helps me test keyboard navigation, TalkBack, and large text in forms and data tables as I work toward stable component releases.
+
+**[Sponsor monthly](https://github.com/sponsors/joelromanpr)** · [Give once](https://github.com/sponsors/joelromanpr?frequency=one-time)
